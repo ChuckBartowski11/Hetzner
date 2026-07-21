@@ -10,6 +10,7 @@
 [![Symfony](https://img.shields.io/badge/Symfony-6.4%20%7C%207.x-000000?logo=symfony&logoColor=white)](https://symfony.com/)
 [![Tests](https://img.shields.io/badge/tests-27%20passing-brightgreen?logo=github)](tests/)
 [![Coverage](https://img.shields.io/badge/APIs-Cloud%20%2B%20Robot%20%2B%20DNS-blue)](#api-reference)
+[![Packagist](https://img.shields.io/packagist/v/chuckbartowski/hetzner-sdk?label=packagist&color=f28d1a)](https://packagist.org/packages/chuckbartowski/hetzner-sdk)
 [![License](https://img.shields.io/badge/license-MIT-yellow)](LICENSE)
 
 *Servers · Volumes · Networks · Load Balancers · Firewalls · Dedicated servers · Rescue · vSwitch · DNS zones*
@@ -84,29 +85,10 @@ Framework-agnostic core — usable from any PHP project, script, or worker — w
 
 ## Installation
 
-If the package is available on [Packagist](https://packagist.org/packages/chuckbartowski/hetzner-sdk):
+The package is published on [Packagist](https://packagist.org/packages/chuckbartowski/hetzner-sdk):
 
 ```bash
 composer require chuckbartowski/hetzner-sdk
-```
-
-Otherwise, install it straight from the Git repository — add it as a VCS source in your project's `composer.json`:
-
-```json
-{
-    "repositories": [
-        {
-            "type": "vcs",
-            "url": "https://github.com/ChuckBartowski11/Hetzner"
-        }
-    ]
-}
-```
-
-Then require it:
-
-```bash
-composer require chuckbartowski/hetzner-sdk:^1.0
 ```
 
 ## Quick Start (plain PHP)
