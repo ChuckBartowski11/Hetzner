@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-label="Hetzner SDK PHP">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1a1a1a"/>
+      <stop offset="0.55" stop-color="#5a0a12"/>
+      <stop offset="1" stop-color="#d50c2d"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#d50c2d"/>
+      <stop offset="1" stop-color="#ffc2cc"/>
+    </linearGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.6" fill="#ffffff" opacity="0.09"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="280" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="280" rx="16" fill="url(#dots)"/>
+
+  <g opacity="0.16" stroke="#ffffff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="935" y="60" width="150" height="30" rx="6"/>
+    <rect x="935" y="100" width="150" height="30" rx="6"/>
+    <rect x="935" y="140" width="150" height="30" rx="6"/>
+    <circle cx="953" cy="75" r="4" fill="#ffffff" stroke="none"/>
+    <circle cx="953" cy="115" r="4" fill="#ffffff" stroke="none"/>
+    <circle cx="953" cy="155" r="4" fill="#ffffff" stroke="none"/>
+    <path d="M1010 200a26 26 0 0 1 6 51h-72a32 32 0 0 1-5-63 40 40 0 0 1 71 12z"/>
+  </g>
+
+  <g opacity="0.22" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="20" fill="#ffffff">
+    <text x="76" y="228">$cloud-&gt;servers()-&gt;create('web01', 'cx22', 'ubuntu-24.04');</text>
+  </g>
+
+  <g font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="76" y="118" font-size="60" font-weight="800" fill="#ffffff" letter-spacing="-1">Hetzner SDK PHP</text>
+    <text x="76" y="166" font-size="30" font-weight="500" fill="#ffc2cc">Cloud + Robot + DNS, one SDK</text>
+  </g>
+
+  <rect x="78" y="188" width="220" height="6" rx="3" fill="url(#accent)"/>
+
+  <g font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#ffffff" opacity="0.85" text-anchor="middle">
+    <g>
+      <rect x="700" y="52" width="86" height="30" rx="15" fill="#ffffff" opacity="0.12"/>
+      <text x="743" y="72">Cloud</text>
+    </g>
+    <g>
+      <rect x="798" y="52" width="90" height="30" rx="15" fill="#ffffff" opacity="0.12"/>
+      <text x="843" y="72">Robot</text>
+    </g>
+    <g>
+      <rect x="700" y="94" width="72" height="30" rx="15" fill="#ffffff" opacity="0.12"/>
+      <text x="736" y="114">DNS</text>
+    </g>
+    <g>
+      <rect x="784" y="94" width="112" height="30" rx="15" fill="#ffffff" opacity="0.12"/>
+      <text x="840" y="114">Dedicated</text>
+    </g>
+  </g>
+</svg>
