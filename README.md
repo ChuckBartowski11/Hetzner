@@ -56,6 +56,7 @@ Framework-agnostic core — usable from any PHP project, script, or worker — w
 - [Error Handling](#error-handling)
 - [Testing](#testing)
 - [Security Notes](#security-notes)
+- [WHMCS module](#whmcs-module)
 - [License](#license)
 
 ---
@@ -379,6 +380,19 @@ vendor/bin/phpunit
 - Cloud tokens are per-project — one read-write token per application, revocable individually. Robot webservice credentials are account-wide: store them in your vault and restrict which service uses them.
 - `remove()` on servers, volumes and load balancers is irreversible — enable delete protection (`changeProtection`) on critical resources and gate destructive calls behind confirmation flows.
 - Robot `cancel()` schedules a real contract cancellation — double-gate it.
+
+## WHMCS module
+
+A ready-to-use **WHMCS provisioning module** ships in [`whmcs/modules/servers/hetznersdk/`](whmcs/modules/servers/hetznersdk). It provisions a Hetzner Cloud server through this SDK — create + wait for the action, suspend (power off), unsuspend, terminate, reboot.
+
+**Install**
+
+1. `composer require chuckbartowski/hetzner-sdk` in your WHMCS root.
+2. Copy the `hetznersdk` folder into `<whmcs>/modules/servers/`.
+3. Add a server with **Type: Hetzner Cloud (SDK)** and your **Cloud API token** in the *Access Hash* field.
+4. Set the config options: **Server type** (`cx22`…), **Image** (`ubuntu-24.04`…), **Location** (`fsn1`…).
+
+The server is named `whmcs-<serviceid>`, so the module finds it again on suspend/terminate. Creation blocks on the returned action via `actions()->waitFor()`.
 
 ## License
 
